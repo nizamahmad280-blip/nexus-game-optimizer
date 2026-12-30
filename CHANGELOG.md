@@ -1,0 +1,11 @@
+## 1.0.0
+- Rilis pertama NEXUS GAME OPTIMIZER untuk AxManager (tanpa root)
+- Mode gaming per-game (Gaming Mode + Auto-Apply), Target Game, buka game langsung dari WebUI
+- Pemantauan perangkat: CPU, RAM, baterai, suhu/thermal, aplikasi di depan
+- License PRO terikat perangkat (verifikasi offline): Boost RAM, Trim Cache, Preset Ultra, Profil Per-Game, Governor Performance (root), FPS Overlay melayang
+- FPS Meter WebUI membaca FPS game 3D (Roblox, ML, PUBG, FF, dll.) lewat `dumpsys SurfaceFlinger --latency` pada layer `SurfaceView (BLAST)` tanpa root, dengan cadangan `dumpsys gfxinfo`
+- FPS Overlay melayang via APK pendamping `com.nexus.fpsoverlay` (loop pembaca FPS memakai `nohup` + file PID)
+- Toggle gratis: Refresh Rate Maksimum, Jangan Ganggu (DND), Visual Load Reduction
+- Label UI: **Aktif Sekarang** (toggle langsung) vs **Simpan untuk Game Ini** (profil otomatis), status tersinkron saat WebUI dibuka
+- Tautan pembelian resmi: https://lynk.id/nexxus
+- Panduan setelan baterai AxManager ke "Tanpa batasan"

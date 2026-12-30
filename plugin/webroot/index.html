@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030610">
+    <title>NEXUS GAME OPTIMIZER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+
+    <header class="header">
+        <div class="brand">
+            <div class="logo">N</div>
+            <div>
+                <h1>NEXUS</h1>
+                <span>GAME OPTIMIZER</span>
+            </div>
+        </div>
+
+        <div class="status" id="systemStatusBox">
+            <span class="status-dot"></span>
+            <span id="systemStatus">SYSTEM CHECKING</span>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-label">PERFORMANCE CONTROL CENTER</div>
+
+            <h2>GAMING<br><span>INTELLIGENCE</span></h2>
+
+            <p>
+                Intelligent performance monitoring
+                for your Android device.
+            </p>
+
+            <div class="device-card">
+                <div>
+                    <small>DEVICE</small>
+                    <strong id="deviceName">Detecting...</strong>
+                </div>
+
+                <div>
+                    <small>ANDROID</small>
+                    <strong id="androidVersion">Detecting...</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVE GAME -->
+        <section class="section">
+            <div class="section-heading">
+                <h3>FOREGROUND APP DETECTION</h3>
+                <span>LIVE STATUS</span>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong id="activeGameName">No app detected</strong>
+                    <small id="activeGameDetail">
+                        Waiting for foreground app
+                    </small>
+                </div>
+
+                <span id="gameDetectionStatus">STANDBY</span>
+            </div>
+        </section>
+
+        <!-- PERFORMANCE MONITOR -->
+        <section class="section">
+            <div class="section-heading">
+                <h3>PERFORMANCE MONITOR</h3>
+                <span>LIVE DATA</span>
+            </div>
+
+            <div class="monitor-grid">
+
+                <div class="monitor-card">
+                    <small>RAM USAGE</small>
+                    <strong id="ramValue">--</strong>
+                    <span id="ramDetail">Waiting for data</span>
+                </div>
+
+                <div class="monitor-card">
+                    <small>CPU STATUS</small>
+                    <strong id="cpuValue">--</strong>
+                    <span id="cpuDetail">Not measured</span>
+                </div>
+
+                <div class="monitor-card">
+                    <small>BATTERY</small>
+                    <strong id="batteryValue">--</strong>
+                    <span id="batteryDetail">Waiting for data</span>
+                </div>
+
+                <div class="monitor-card">
+                    <small>TEMPERATURE</small>
+                    <strong id="tempValue">--</strong>
+                    <span id="tempDetail">Battery sensor</span>
+                </div>
+
+            </div>
+
+            <div class="monitor-connection">
+                <span id="apiStatus">API: CHECKING...</span>
+                <span id="lastUpdate">Last update: --</span>
+            </div>
+
+            <p id="monitorMessage" class="notice">
+                Waiting for system information.
+            </p>
+        </section>
+        
+<!-- PERFORMANCE ALERT -->
+<section class="section">
+    <div class="section-heading">
+        <h3>PERFORMANCE ALERT</h3>
+        <span id="alertCount">0 ALERTS</span>
+    </div>
+
+    <div id="alertPanel" class="alert-panel">
+
+        <div class="alert-card">
+            <span class="alert-indicator"></span>
+
+            <div class="alert-content">
+                <strong>System Monitoring</strong>
+                <small>
+                    Waiting for performance data.
+                </small>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <!-- ANTI-LAG BOOST -->
+        <section class="section">
+            <div class="section-heading">
+                <h3>ANTI-LAG BOOST</h3>
+                <span>SHELL SAFE</span>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>FPS Meter</strong>
+                    <small id="fpsStatus">Mengukur FPS aplikasi yang sedang di foreground.</small>
+                </div>
+                <div style="text-align:right">
+                    <strong id="fpsValue">--</strong>
+                    <br>
+                    <button id="fpsButton"
+                        class="toggle"
+                        aria-pressed="false">
+                        CEK FPS
+                    </button>
+                </div>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>CPU Governor</strong>
+                    <small id="governorStatus">Membaca governor CPU...</small>
+                </div>
+            </div>
+
+            <p class="notice">
+                Boost memakai perintah resmi Android am kill-all. Game yang sedang
+                di background bisa ikut ditutup, jadi jalankan sebelum mulai bermain.
+                Governor performance hanya diterapkan di mode root; di mode shell governor hanya dibaca.
+            </p>
+        </section>
+
+        <!-- UNIVERSAL GAME OPTIMIZATION -->
+        <section class="section">
+            <div class="section-heading">
+                <h3>GAME OPTIMIZATION</h3>
+                <span>UNIVERSAL ENGINE</span>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong id="optimizationProfile">
+                        Universal Gaming Profile
+                    </strong>
+                    <small id="optimizationDescription">
+                        General performance guidance for Android games.
+                    </small>
+                </div>
+            </div>
+
+            <div class="optimization-card stack">
+                <div>
+                    <strong>Target Game (Android Game Mode)</strong>
+                    <small>
+                        Pilih game/aplikasi target. Tombol BUKA GAME membuka aplikasi
+                        lewat perintah resmi Android (am start), tanpa memaksa Game Mode
+                        overlay yang bisa membuat game gagal dibuka.
+                    </small>
+                </div>
+
+                <select id="gameSelect" class="select" aria-label="Target game">
+                    <option value="">Memuat daftar aplikasi...</option>
+                </select>
+
+                <button id="launchGameButton"
+                    class="toggle wide"
+                    type="button"
+                    aria-pressed="false">
+                    BUKA GAME
+                </button>
+
+                <p id="launchGameStatus" class="notice">
+                    Pilih game/aplikasi lalu tekan BUKA GAME.
+                </p>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Visual Load Reduction</strong>
+                    <small id="visualModeDescription">
+                        Guidance for reducing graphics workload.
+                    </small>
+                </div>
+
+                <button id="visualModeButton"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Gaming Mode</strong>
+                    <small>Animasi 0.5x + Game Mode performance untuk target game</small>
+                </div>
+
+                <button id="gamingToggle"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Refresh Rate Maksimum — Aktif Sekarang</strong>
+                    <small>
+                        Aktif sekarang: paksa layar ke refresh rate tertinggi saat ini juga, langsung tanpa menunggu game.
+                    </small>
+                </div>
+
+                <button id="refreshToggle"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Jangan Ganggu (DND) — Aktif Sekarang</strong>
+                    <small>
+                        Aktif sekarang: senyapkan notifikasi saat ini juga, langsung tanpa menunggu game.
+                    </small>
+                </div>
+
+                <button id="dndToggle"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Auto-Apply (Background Service)</strong>
+                    <small>
+                        Otomatis terapkan Gaming Mode saat target game dibuka dan restore saat keluar.
+                        Tetap berjalan walau WebUI ditutup (polling ±10 detik). Saat aktif, toggle Gaming Mode manual dikunci.
+                    </small>
+                </div>
+
+                <button id="autoToggle"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <p id="autoModeStatus" class="notice">
+                Auto-Apply nonaktif. Aktifkan agar plugin mengatur game otomatis walau WebUI ditutup.
+            </p>
+
+            <p class="notice">
+                Optimization features only apply changes supported by Android.
+                Game Mode performance hanya diaktifkan bila game mendukung API resmi Android;
+                jika tidak didukung, animasi 0.5x tetap aktif dan Game Mode dilaporkan tidak tersedia.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <strong>NEXUS GAME OPTIMIZER</strong>
+        <small id="appVersion">VERSION 1.0.0 | NO ROOT</small>
+        <small>BEYOND LIMITS. WITHIN HARDWARE.</small>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+  <section class="section">
+    <div class="section-heading">
+        <h3>FITUR PRO</h3>
+        <span>DENGAN LISENSI</span>
+    </div>
+
+<div class="optimization-card">
+                <div>
+                    <strong>Background Process Cleanup</strong>
+                    <small id="boostStatus">
+                        Membersihkan proses background (am kill-all) untuk membebaskan RAM.
+                        Proses foreground tidak ditutup.
+                    </small>
+                </div>
+
+                <button id="boostButton"
+                    class="toggle"
+                    aria-pressed="false">
+                    BOOST
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Trim Cache</strong>
+                    <small id="trimStatus">
+                        Membersihkan cache aplikasi yang menumpuk agar ruang penyimpanan lega.
+                    </small>
+                </div>
+
+                <button id="trimButton"
+                    class="toggle"
+                    aria-pressed="false">
+                    TRIM
+                </button>
+            </div>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>FPS Overlay Melayang</strong>
+                    <small id="fpsOverlayStatus">
+                        Angka FPS mengambang di layar saat bermain. Fitur PRO, berjalan selama
+                        Gaming Mode/Ultra atau dinyalakan manual di sini.
+                    </small>
+                </div>
+
+                <button id="fpsOverlayButton"
+                    class="toggle"
+                    aria-pressed="false">
+                    OFF
+                </button>
+            </div>
+
+            <div class="optimization-card stack">
+                <div>
+                    <strong>Profil Per-Game — Simpan untuk Game Ini</strong>
+                    <small id="profileStatus">
+                        Bukan status aktif sekarang. Simpan pengaturan Refresh &amp; DND khusus untuk target game di atas; baru diterapkan otomatis oleh Gaming Mode / Auto-Apply.
+                    </small>
+                </div>
+
+                <button id="profileRefreshButton"
+                    class="toggle wide"
+                    type="button"
+                    aria-pressed="true">
+                    Simpan untuk Game Ini — Refresh: ON
+                </button>
+
+                <button id="profileDndButton"
+                    class="toggle wide"
+                    type="button"
+                    aria-pressed="true">
+                    Simpan untuk Game Ini — DND: ON
+                </button>
+            </div>
+
+
+            <p id="gameModeStatus" class="notice">
+                Pilih target game (opsional), lalu nyalakan Gaming Mode.
+            </p>
+
+            <div class="optimization-card">
+                <div>
+                    <strong>Preset Ultra</strong>
+                    <small id="ultraStatus">
+                        Sekali tekan: Boost + trim cache + animasi rendah + refresh maks + jangan ganggu. Fitur PRO.
+                        Kembalikan dengan Gaming Mode OFF.
+                    </small>
+                </div>
+
+                <button id="ultraButton"
+                    class="toggle"
+                    aria-pressed="false">
+                    ULTRA
+                </button>
+            </div>
+
+              </section>
+
+  <section id="licenseSection" class="nexus-license-card">
+    <div class="nexus-license-head">
+      <span class="nexus-license-badge">PRO</span>
+      <div>
+        <h2>License PRO</h2>
+        <p class="nexus-license-sub">Boost adalah fitur PRO. 1 key berlaku untuk 1 HP.</p>
+      </div>
+    </div>
+
+    <div class="nexus-license-step">
+      <span class="nexus-license-stepnum">1</span>
+      <div class="nexus-license-stepbody">
+        <p class="nexus-license-label">Kode device HP ini</p>
+        <div class="nexus-license-code-row">
+          <code id="deviceCodeValue" class="nexus-license-code">memuat...</code>
+          <button id="copyDeviceButton" type="button" class="nexus-license-copy">Salin</button>
+        </div>
+        <p class="nexus-license-hint">Kirim kode ini ke penjual untuk mendapat key khusus HP-mu. 1 key = 1 HP. Ganti HP/reset: key pengganti pertama gratis (sertakan screenshot kode device baru), berikutnya Rp10.000.</p>
+      </div>
+    </div>
+
+    <div class="nexus-license-step">
+      <span class="nexus-license-stepnum">2</span>
+      <div class="nexus-license-stepbody">
+        <p class="nexus-license-label">License key dari penjual</p>
+        <input id="licenseKeyInput" type="text" class="nexus-license-input"
+               placeholder="Masukkan license key Anda" autocomplete="off"
+               autocapitalize="characters" spellcheck="false">
+        <button id="licenseActivateButton" type="button" class="nexus-license-activate">Aktifkan PRO</button>
+        <p id="licenseStatus" class="nexus-license-status"></p>
+      </div>
+    </div>
+
+    <p class="nexus-license-foot">
+      Belum punya key? <a href="https://lynk.id/nexxus" target="_blank">Beli / donasi di sini</a>
+    </p>
+  </section>
+
+</body>
+</html>

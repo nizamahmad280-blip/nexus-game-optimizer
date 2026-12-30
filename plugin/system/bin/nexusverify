@@ -1,0 +1,6 @@
+#!/system/bin/sh
+d=${0%/*}
+case "$(uname -m 2>/dev/null)" in
+    aarch64|arm64) exec "$d/nexusverify64" "$@" ;;
+    *) exec "$d/nexusverify32" "$@" ;;
+esac

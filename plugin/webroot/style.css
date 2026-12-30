@@ -1,0 +1,477 @@
+:root {
+    --bg: #030610;
+    --panel: #091326;
+    --panel2: #0d1c35;
+    --green: #20baff;
+    --green2: #0878d1;
+    --text: #e5f5ff;
+    --muted: #829bb8;
+    --border: rgba(32,186,255,0.20);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.app {
+    max-width: 650px;
+    margin: auto;
+    padding: 20px 17px 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: rgba(32,186,255,0.1);
+    border: 1px solid var(--green);
+    color: var(--green);
+    font-size: 26px;
+    font-weight: 900;
+    box-shadow: 0 0 15px rgba(32,186,255,0.25);
+}
+
+.brand h1 {
+    font-size: 19px;
+    letter-spacing: 3px;
+}
+
+.brand span {
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.status {
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    margin-right: 5px;
+    box-shadow: 0 0 8px var(--green);
+}
+
+.status.offline {
+    color: #ff6b6b;
+}
+
+.status.offline .status-dot {
+    background: #ff5555;
+    box-shadow: 0 0 8px #ff5555;
+}
+
+.hero {
+    padding: 35px 20px 24px;
+    margin-top: 18px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background:
+        radial-gradient(circle at 90% 10%,
+        rgba(32,186,255,0.17), transparent 40%),
+        linear-gradient(145deg, #0c1930, #050a16);
+}
+
+.hero-label {
+    color: var(--green);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    line-height: 1.1;
+    margin: 18px 0 12px;
+    letter-spacing: 1px;
+}
+
+.hero h2 span {
+    color: var(--green);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.device-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.device-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.device-card small {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.device-card strong {
+    font-size: 11px;
+}
+
+.section {
+    margin-top: 30px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.section-heading h3 {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.section-heading span {
+    color: var(--green);
+    font-size: 9px;
+}
+
+.games {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.game-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    text-align: left;
+}
+
+.game-card.active {
+    border-color: var(--green);
+    background: var(--panel2);
+    box-shadow: 0 0 12px rgba(32,186,255,0.12);
+}
+
+.game-icon {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 7px;
+    background: rgba(32,186,255,0.1);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.game-card div:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.game-card strong {
+    font-size: 12px;
+}
+
+.game-card small {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.arrow {
+    margin-left: auto;
+    color: var(--green);
+    font-size: 23px;
+}
+
+.monitor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.monitor-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.monitor-card small {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.monitor-card strong {
+    color: var(--green);
+    font-size: 23px;
+}
+
+.monitor-card span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.optimization-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.optimization-card + .optimization-card {
+    margin-top: 10px;
+}
+
+.optimization-card.stack {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.select {
+    width: 100%;
+    padding: 10px;
+    background: #101e35;
+    border: 1px solid var(--green);
+    border-radius: 5px;
+    color: var(--text);
+    font-size: 11px;
+}
+
+.select:disabled {
+    opacity: 0.6;
+}
+
+.optimization-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.optimization-card strong {
+    font-size: 13px;
+}
+
+.optimization-card small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.toggle {
+    padding: 9px 18px;
+    background: #101e35;
+    border: 1px solid var(--green);
+    color: var(--green);
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.toggle.on {
+    background: var(--green);
+    color: #03101a;
+}
+
+.toggle.wide {
+    width: 100%;
+    padding: 11px 16px;
+}
+
+.notice {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+footer strong {
+    color: var(--green);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer small {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+/* ==============================
+   NEXUS PERFORMANCE ALERT SYSTEM
+============================== */
+
+.alert-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.alert-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+}
+
+.alert-indicator {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--green);
+    box-shadow: 0 0 9px var(--green);
+}
+
+.alert-card.warning {
+    border-color: rgba(255, 190, 70, 0.5);
+}
+
+.alert-card.warning .alert-indicator {
+    background: #ffbe46;
+    box-shadow: 0 0 9px #ffbe46;
+}
+
+.alert-card.critical {
+    border-color: rgba(255, 85, 85, 0.6);
+}
+
+.alert-card.critical .alert-indicator {
+    background: #ff5555;
+    box-shadow: 0 0 9px #ff5555;
+}
+
+.alert-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.alert-content strong {
+    font-size: 11px;
+}
+
+.alert-content small {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.alert-empty {
+    padding: 15px;
+    color: var(--muted);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-size: 11px;
+}
+
+/* TOGGLE ACTIVE STATE */
+
+.toggle.active {
+    background: var(--green);
+    color: #03101a;
+}
+
+.toggle:disabled {
+    opacity: 0.6;
+}
+
+/* Keep long diagnostic output readable */
+.optimization-card div {
+    min-width: 0;
+}
+
+.optimization-card small {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+/* --- NEXUS License PRO card --- */
+.nexus-license-card{margin:20px 16px 28px;padding:18px 16px;border-radius:18px;background:linear-gradient(160deg,rgba(34,211,238,.10),rgba(167,139,250,.10)),rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14)}
+.nexus-license-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
+.nexus-license-badge{flex:0 0 auto;background:linear-gradient(120deg,#22d3ee,#a78bfa);color:#0b1020;font-weight:800;font-size:12px;letter-spacing:.08em;padding:4px 10px;border-radius:999px;margin-top:2px}
+.nexus-license-card h2{margin:0;font-size:18px}
+.nexus-license-sub{margin:4px 0 0;font-size:13px;opacity:.75}
+.nexus-license-step{display:flex;gap:12px;margin-bottom:16px}
+.nexus-license-stepnum{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;margin-top:2px}
+.nexus-license-stepbody{flex:1;min-width:0}
+.nexus-license-label{margin:0 0 8px;font-size:13px;font-weight:600;opacity:.9}
+.nexus-license-code-row{display:flex;gap:8px}
+.nexus-license-code{flex:1;min-width:0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:17px;letter-spacing:.14em;text-align:center;padding:11px 8px;border-radius:12px;background:rgba(0,0,0,.35);border:1px dashed rgba(255,255,255,.35);color:#7dd3fc;overflow:hidden;text-overflow:ellipsis}
+.nexus-license-copy{flex:0 0 auto;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;font-weight:600}
+.nexus-license-hint{margin:8px 0 0;font-size:12px;opacity:.65}
+.nexus-license-input{width:100%;box-sizing:border-box;padding:13px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.35);color:inherit;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.nexus-license-input:focus{outline:2px solid #22d3ee;outline-offset:1px}
+.nexus-license-activate{width:100%;margin-top:10px;padding:13px;border:0;border-radius:12px;background:linear-gradient(120deg,#22d3ee,#a78bfa);color:#0b1020;font-weight:800;font-size:15px}
+.nexus-license-activate:active{transform:scale(.99)}
+.nexus-license-status{margin:10px 0 0;font-size:13px;min-height:16px}
+.nexus-license-status.is-pro{color:#34d399;font-weight:600}
+.nexus-license-foot{margin:4px 0 0;font-size:13px;opacity:.8;text-align:center}

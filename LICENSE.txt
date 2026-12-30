@@ -1,0 +1,38 @@
+NEXUS GAME OPTIMIZER - Ketentuan Penggunaan
+Copyright (c) NEXUS. Seluruh hak cipta dilindungi.
+
+1. PEMAKAIAN GRATIS
+   Plugin ini boleh dipakai secara gratis untuk keperluan pribadi. Fitur gratis
+   (monitor perangkat termasuk FPS meter WebUI, mode gaming dasar, dan
+   pengaturan animasi) dapat dipakai tanpa key.
+
+2. FITUR PRO DAN LICENSE KEY
+   - Fitur PRO meliputi Boost, Preset Ultra, Trim Cache, Profil per-game
+     (penyimpanan dan penerapan otomatis refresh rate/DND per judul game),
+     governor performance (mode root), extras otomatis Gaming Mode/Auto-Apply,
+     dan FPS Overlay melayang. Fitur-fitur ini hanya aktif dengan license key
+     yang sah. Toggle manual refresh rate dan DND serta pemilihan target game
+     tetap termasuk fitur gratis.
+   - Satu key berlaku untuk SATU HP saja. Key dibuat khusus dari kode device
+     HP pembeli (dari Android ID + model HP), dan tidak dapat dipindahkan
+     atau dipakai di HP lain.
+   - Dilarang membagikan, memperjualbelikan kembali, atau menyebarluaskan key
+     milik pembeli lain.
+   - Jika HP diganti atau di-reset ke setelan pabrik, kode device akan berubah
+     dan key lama tidak lagi berlaku. Pembeli dapat meminta key pengganti kepada
+     penjual dengan mengirim screenshot yang menunjukkan kode device baru.
+   - Key pengganti pertama diberikan gratis. Penggantian berikutnya berbayar Rp10.000,
+     dan penjual berhak menolak permintaan yang
+     berulang atau terindikasi penyalahgunaan.
+   - Penjual mencatat kode device untuk setiap key yang diterbitkan sebagai
+     bukti pembelian dan penggantian.
+
+3. PEMBARUAN
+   Versi terbaru plugin disediakan oleh penjual. Perbarui hanya dari sumber
+   resmi penjual.
+
+4. TANPA GARANSI
+   Plugin disediakan "sebagaimana adanya" tanpa jaminan apa pun. Hasil dapat
+   berbeda pada tiap perangkat dan tidak ada jaminan bebas lag 100%.
+   Perubahan pengaturan bersifat dapat dikembalikan (restore tersedia di WebUI).
+   Penggunaan plugin ini adalah tanggung jawab pengguna sendiri.
